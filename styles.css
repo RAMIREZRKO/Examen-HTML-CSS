@@ -1,0 +1,20 @@
+:root {
+  --azul-oscuro: #0B1F3A;   /* encabezado y pie de página */
+  --azul:        #1E88E5;   /* botones principales y enlaces */
+  --azul-hover:  #1565C0;
+  --turquesa:    #00C2A8;   /* detalles y precios */
+  --naranja:     #FF6B35;   /* ofertas y llamados a la acción */
+  --naranja-hover:#E85A26;
+  --fondo:       #F5F7FA;   /* fondo general */
+  --blanco:      #FFFFFF;
+  --texto:       #1F2937;   /* texto principal */
+  --gris:        #6B7280;   /* texto secundario */
+  --borde:       #E5E7EB;
+  --exito:       #2E7D32;
+  --error:       #E53935;
+
+  --radio: 10px;
+  --sombra: 0 4px 14px #0B1F3A1A; /* hex con transparencia (8 dígitos) */
+  --ancho-max: 1150px;
+}
+

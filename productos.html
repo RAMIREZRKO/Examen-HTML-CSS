@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<!--
+  RF02 - Catálogo: listar productos y permitir filtrarlos por búsqueda, categoría, precio y orden.
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo completo de productos tecnológicos con filtros.">
+  <title>Productos | tecnoFix</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__barra">
+      <a href="index.html" class="logo"><span>Tech</span></a>
+
+      <!-- Menú hamburguesa con CSS puro: el checkbox abre/cierra el menú en móvil -->
+      <input type="checkbox" id="menu" class="menu-check">
+      <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
+
+      <nav class="nav" aria-label="Menú principal">
+        <ul class="nav__lista">
+          <li><a class="nav__enlace" href="index.html">Inicio</a></li>
+          <li><a class="nav__enlace" href="productos.html" aria-current="page">Productos</a></li>
+          <li><a class="nav__enlace" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
+          <li><a class="nav__enlace nav__enlace--carrito" href="carrito.html">🛒 Carrito (2)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-pagina">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Accesorios</p>
+        <h1>Catálogo de accesorios</h1>
+        <p>Filtra por categoría, precio o marca para encontrar tu producto ideal.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor catalogo">
+
+        <!-- Formulario de filtros (method GET: los filtros viajan en la URL) -->
+        <aside class="filtros" aria-label="Filtros del catálogo">
+          <form action="productos.html" method="get">
+            <div class="campo">
+              <label for="buscar">Buscar</label>
+              <input type="search" id="buscar" name="q" placeholder="Ej: audífonos">
+            </div>
+
+            <fieldset>
+              <legend>Categoría</legend>
+              <label><input type="checkbox" name="cat" value="portatiles"> Audio</label>
+              <label><input type="checkbox" name="cat" value="wearables"> Wearables</label>
+              <label><input type="checkbox" name="cat" value="gaming"> Gaming</label>
+            </fieldset>
+
+
+    
+
+            <button type="submit" class="btn btn--primario btn--bloque">Aplicar filtros</button>
+            <button type="reset" class="btn btn--borde btn--bloque" style="margin-top:.5rem">Limpiar</button>
+          </form>
+        </aside>
+
+        <section aria-labelledby="titulo-resultados">
+          <h2 id="titulo-resultados">9 productos encontrados</h2>
+          <div class="grilla">
+          <article class="producto">
+            <span class="etiqueta etiqueta--nuevo">Nuevo</span>
+            <figure class="producto__imagen" aria-hidden="true">💻</figure>
+            <div class="producto__cuerpo">
+              <p class="producto__categoria"></p>
+              <h3>Xiaomi burds"</h3>
+              <p class="producto__precio">$60.000</p>
+              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto__imagen" aria-hidden="true">🖥️</figure>
+            <div class="producto__cuerpo">
+              <p class="producto__categoria">Audio</p>
+              <h3>Airpods pro"</h3>
+              <p class="producto__precio">$650.000</p>
+              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+            </div>
+          </article>
+          <article class="producto">
+            <span class="etiqueta">-14%</span>
+            <figure class="producto__imagen" aria-hidden="true">📱</figure>
+            <div class="producto__cuerpo">
+              <p class="producto__categoria">Audio</p>
+              <h3>Smartphone Nova X12</h3>
+              <p class="producto__precio"><del>$2.199.000</del>$1.899.000</p>
+              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+            </div>
+          </article>
+          
+          <article class="producto">
+            <figure class="producto__imagen" aria-hidden="true">🎧</figure>
+            <div class="producto__cuerpo">
+              <p class="producto__categoria">Audio</p>
+              <h3>Audífonos inalámbricos Pro</h3>
+              <p class="producto__precio">$459.000</p>
+              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto__imagen" aria-hidden="true">🔊</figure>
+            <div class="producto__cuerpo">
+              <p class="producto__categoria">Audio</p>
+              <h3>Parlante Bluetooth Bass</h3>
+              <p class="producto__precio">$329.000</p>
+              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto__imagen" aria-hidden="true">⌚</figure>
+            <div class="producto__cuerpo">
+              <p class="producto__categoria">Wearables</p>
+              <h3>Smartwatch Fit 3</h3>
+              <p class="producto__precio">$689.000</p>
+              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto__imagen" aria-hidden="true">🎮</figure>
+            <div class="producto__cuerpo">
+              <p class="producto__categoria">Gaming</p>
+              <h3>Control inalámbrico</h3>
+              <p class="producto__precio">$249.000</p>
+              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto__imagen" aria-hidden="true">⌨️</figure>
+            <div class="producto__cuerpo">
+              <p class="producto__categoria">Gaming</p>
+              <h3>Teclado mecánico RGB</h3>
+              <p class="producto__precio">$299.000</p>
+              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+            </div>
+          </article>
+          </div>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__grilla">
+      <section>
+        <h3>tecnoFix</h3>
+        <p>Servicios de Reparacion y Accesorios</p>
+      </section>
+      <nav aria-label="Enlaces del pie">
+        <h3>Tienda</h3>
+        <ul>
+          <li><a href="productos.html">Catálogo</a></li>
+          <li><a href="ofertas.html">Ofertas</a></li>
+          <li><a href="carrito.html">Mi carrito</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Enlaces de la empresa">
+        <h3>Empresa</h3>
+        <ul>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h3>Contáctanos</h3>
+        📍 Calle 5 # 10-20, Popayán<br>
+        📞 <a href="tel:+576021234567">3126813642</a><br>
+        ✉️ <a href="mailto:ventas@novatech.co">ventas@tecnoFix.co</a>
+      </address>
+    </div>
+    <p class="pie__copy">&copy; 2026 tecnoFix</p>
+  </footer>
+
+</body>
+</html>

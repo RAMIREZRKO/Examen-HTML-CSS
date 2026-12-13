@@ -16,111 +16,80 @@
       <input type="checkbox" id="menu" class="menu-check">
       <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
 
-      <nav class="nav" aria-label="Menú principal">
-        <ul class="nav__lista">
-          <li><a class="nav__enlace" href="index.html">Inicio</a></li>
-          <li><a class="nav__enlace" href="productos.html">Productos</a></li>
-          <li><a class="nav__enlace" href="servicios.html" aria-current="page">Servicios</a></li>
-          <li><a class="nav__enlace" href="nosotros.html">Nosotros</a></li>
-          <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
-          <li><a class="nav__enlace nav__enlace--carrito" href="carrito.html">🛒 Carrito (2)</a></li>
-        </ul>
-      </nav>
+       <!-- menu -->
+    <nav aria-label="menu principal">
+        <a href="index.html">inicio</a>
+        <a href="servicios.html" aria-current="page">servicios</a>
+        <a href="productos.html">productos</a>
+        <a href="nosotros.html">nosotros</a>
+        <a href="contacto.html">contacto</a>
+    </nav>
+
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="contenedor hero__contenido">
-        <div>
-          <h1>Servicios técnicos para tu tecnología</h1>
-          <p>Asesoría, reparación y accesorios para ayudarte a mantener tus dispositivos en buen estado.</p>
-          <div class="grupo-botones">
-            <a href="contacto.html" class="btn btn--acento">Contáctanos</a>
-          </div>
+  <!-- contenido de la pagina -->
+    <main>
+         <!-- tabla de servicios -->
+    <section>
+        <h1>servicios y precios</h1>
+        <div class="tabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">servicio</th>
+                        <th scope="col">equipo</th>
+                        <th scope="col">tiempo estimado</th>
+                        <th scope="col">precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>diagnostico general</td>
+                        <td>computador</td>
+                        <td>1 dia</td>
+                        <td>$30.000</td>
+                    </tr>
+                    <tr>
+                        <td>mantenimiento interno</td>
+                        <td>portatil</td>
+                        <td>2 dias</td>
+                        <td>$65.000</td>
+                    </tr>
+                    <tr>
+                        <td>instalacion de sistema</td>
+                        <td>computador</td>
+                        <td>1 dia</td>
+                        <td>$55.000</td>
+                    </tr>
+                    <tr>
+                        <td>cambio de pantalla</td>
+                        <td>celular</td>
+                        <td>3 dias</td>
+                        <td>desde $90.000</td>
+                    </tr>
+                    <tr>
+                        <td>cambio de bateria</td>
+                        <td>celular</td>
+                        <td>2 dias</td>
+                        <td>desde $60.000</td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
-        <div class="hero__icono" aria-hidden="true">🔧</div>
-      </div>
     </section>
 
-    <section class="seccion">
-      <div class="contenedor">
-        <h2 class="seccion__titulo">¿Cómo podemos ayudarte?</h2>
-        <p class="seccion__subtitulo">Consulta nuestros servicios y comunícate con nosotros para recibir asesoría.</p>
+    <aside>
+        <p>precios de ejemplo. el costo final depende del modelo del equipo.</p>
+    </aside>
 
-        <div class="grilla">
-          <article class="beneficio">
-            <div class="beneficio__icono" aria-hidden="true">🛠️</div>
-            <h3>Servicio técnico</h3>
-            <p>Revisión y reparación de dispositivos tecnológicos. Contáctanos para consultar por tu equipo.</p>
-          </article>
+    <a class="boton" href="contacto.html">solicitar un servicio</a>
+    </main>
 
-          <article class="beneficio">
-            <div class="beneficio__icono" aria-hidden="true">⚙️</div>
-            <h3>Repuestos originales</h3>
-            <p>Trabajamos con repuestos originales para las reparaciones que realizamos.</p>
-          </article>
-
-          <article class="beneficio">
-            <div class="beneficio__icono" aria-hidden="true">🎧</div>
-            <h3>Accesorios</h3>
-            <p>Encuentra accesorios de tecnología para distintas marcas y necesidades.</p>
-          </article>
-
-          <article class="beneficio">
-            <div class="beneficio__icono" aria-hidden="true">💬</div>
-            <h3>Asesoría técnica</h3>
-            <p>Recibe asesoría gratuita para resolver tus dudas sobre productos y tecnología.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="seccion seccion--blanca">
-      <div class="contenedor">
-        <h2 class="seccion__titulo">¿Necesitas ayuda con tu equipo?</h2>
-        <p class="seccion__subtitulo">Comunícate con tecnoFix para consultar sobre una reparación o accesorio.</p>
-        <div class="grupo-botones">
-          <a href="contacto.html" class="btn btn--acento">Ir a contacto</a>
-          <a href="productos.html" class="btn btn--borde">Ver productos</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="pie">
-    <div class="contenedor pie__grilla">
-      <section>
-        <h3>tecnoFix</h3>
-        <p>Servicios de reparación y accesorios.</p>
-      </section>
-
-      <nav aria-label="Enlaces de la tienda">
-        <h3>Tienda</h3>
-        <ul>
-          <li><a href="productos.html">Catálogo</a></li>
-          <li><a href="carrito.html">Mi carrito</a></li>
-        </ul>
-      </nav>
-
-      <nav aria-label="Enlaces de la empresa">
-        <h3>Empresa</h3>
-        <ul>
-          <li><a href="nosotros.html">Nosotros</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
-
-      <address>
-        <h3>Contáctanos</h3>
-        📍 Calle 5 # 10-20, Popayán<br>
-        📞 <a href="tel:+573126813642">312 681 3642</a><br>
-        ✉️ <a href="mailto:reparacion@tecnofix.co">reparacion@tecnofix.co</a>
-      </address>
-    </div>
-
-    <p class="pie__copy">&copy; 2026 tecnoFix</p>
-  </footer>
-
+   <footer>
+        <p>&copy; tecnofix. todos los derechos reservados.</p>
+        <a href="contacto.html">contacto</a>
+    </footer>
+    
 </body>
 </html>

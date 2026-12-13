@@ -16,60 +16,52 @@
       <input type="checkbox" id="menu" class="menu-check">
       <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
 
-      <nav class="nav" aria-label="Menú principal">
-        <ul class="nav__lista">
-          <li><a class="nav__enlace" href="index.html" aria-current="page">Inicio</a></li>
-          <li><a class="nav__enlace" href="productos.html">Productos</a></li>
-          <li><a class="nav__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="nav__enlace" href="nosotros.html">Nosotros</a></li>
-          <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
-          <li><a class="nav__enlace nav__enlace--carrito" href="carrito.html">🛒 Carrito (2)</a></li>
-        </ul>
-      </nav>
+      <nav aria-label="menu principal">
+        <a href="index.html" aria-current="page">inicio</a>
+        <a href="servicios.html">servicios</a>
+        <a href="productos.html">productos</a>
+        <a href="nosotros.html">nosotros</a>
+        <a href="contacto.html">contacto</a>
+    </nav> 
+    
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="contenedor hero__contenido">
-        <div>
-          <h1>Servicio técnico especializado</h1>
-          <p>Reparación garantizada, repuestos originales y accesorios para distintas marcas.</p>
-          <div class="grupo-botones">
-            <a href="servicios.html" class="btn btn--acento">Conoce nuestros servicios</a>
-          </div>
-        </div>
-        <div class="hero__icono" aria-hidden="true">💻</div>
-      </div>
+   <!-- contenido de la pagina -->
+    <main>
+        <!-- banner de bienvenida -->
+    <section class="banner">
+        <h1>bienvenidos a tecnofix</h1>
+        <p>reparamos computadores, portatiles y celulares en popayan</p>
+        <a class="boton" href="contacto.html">agendar revision</a>
     </section>
 
-    <section class="seccion" id="categorias">
-      <div class="contenedor">
-        <h2 class="seccion__titulo">Compra accesorios por categoría</h2>
-        <p class="seccion__subtitulo">Encuentra rápidamente lo que buscas.</p>
-
-        <div class="grilla">
-          <a href="productos.html" class="categoria">
-            <div class="categoria__icono" aria-hidden="true">📱</div>
-            <h3>Wearables</h3>
-            <p>1 producto</p>
-          </a>
-
-          <a href="productos.html" class="categoria">
-            <div class="categoria__icono" aria-hidden="true">🎧</div>
-            <h3>Audio</h3>
-            <p>5 productos</p>
-          </a>
-
-          <a href="productos.html" class="categoria">
-            <div class="categoria__icono" aria-hidden="true">🎮</div>
-            <h3>Gaming</h3>
-            <p>2 productos</p>
-          </a>
-        </div>
-      </div>
+    <!-- servicios destacados -->
+    <section>
+        <h2>servicios destacados</h2>
+        <ul>
+            <li>mantenimiento de computadores</li>
+            <li>diagnostico de portatiles</li>
+            <li>cambio de pantalla de celulares</li>
+        </ul>
+        <a class="boton" href="servicios.html">ver todos los servicios</a>
     </section>
 
-    <section class="seccion seccion--blanca" id="video">
-      <div class="contenedor video">
-  
+    <!-- video promocional -->
+    <section>
+        <h2>conoce tecnofix</h2>
+        <figure>
+            <video controls preload="metadata">
+                <source src="video/promocional.mp4" type="video/mp4">
+            </video>
+        </figure>
+        <p><a href="https://www.youtube.com/watch?v=_8Ex_j1UH8A">ver video en youtube</a></p>
+    </section>
+    </main>
+
+<footer>
+        <p>&copy; tecnofix. todos los derechos reservados.</p>
+        <a href="contacto.html">contacto</a>
+    </footer>
+</body>
+</html>

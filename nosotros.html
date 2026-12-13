@@ -1,7 +1,4 @@
 <!DOCTYPE html>
-<!--
-  RF10 - Nosotros: presentar la historia, misión, visión, valores y equipo de la tienda.
--->
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -16,60 +13,41 @@
     <div class="contenedor encabezado__barra">
       <a href="index.html" class="logo">tecno<span>Fix</span></a>
 
-      <!-- Menú hamburguesa con CSS puro: el checkbox abre/cierra el menú en móvil -->
+      <!-- menu -->
       <input type="checkbox" id="menu" class="menu-check">
       <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
 
-      <nav class="nav" aria-label="Menú principal">
-        <ul class="nav__lista">
-          <li><a class="nav__enlace" href="index.html">Inicio</a></li>
-          <li><a class="nav__enlace" href="productos.html">Productos</a></li>
-          <li><a class="nav__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="nav__enlace" href="nosotros.html" aria-current="page">Nosotros</a></li>
-          <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
-          <li><a class="nav__enlace nav__enlace--carrito" href="carrito.html">🛒 Carrito (2)</a></li>
-        </ul>
-      </nav>
+      <nav aria-label="menu principal">
+        <a href="index.html">inicio</a>
+        <a href="servicios.html">servicios</a>
+        <a href="productos.html">productos</a>
+        <a href="nosotros.html" aria-current="page">nosotros</a>
+        <a href="contacto.html">contacto</a>
+    </nav>
+
     </div>
   </header>
 
+   <!-- contenido de la pagina -->
   <main>
-    <section class="banner-pagina">
-      <div class="contenedor">
-        <p class="migas"><a href="index.html">Inicio</a> / Nosotros</p>
-        <h1>Sobre nosotros</h1>
-        <p>Empresa de tecnologia y servicio de reparacion </p>
-      </div>
+        <!-- presentacion-->
+    <h1>nosotros</h1>
+
+    <section>
+        <h2>quienes somos</h2>
+        <p>somos un taller de popayan que repara computadores, portatiles y celulares.</p>
     </section>
 
-    <section class="seccion">
-      <div class="contenedor">
-        <article class="tarjeta">
-          <h2>Nuestra historia</h2>
-          <p>tecnoFix nació en 2018 como un pequeño local de reparación de celulares en Popayán. Hoy somos una tienda en línea que vende tecnología original en todo el suroccidente colombiano.</p>
-        </article>
-      </div>
+    <section>
+        <h2>mision</h2>
+        <p>ayudar a nuestros clientes a recuperar sus equipos con un servicio claro y oportuno.</p>
     </section>
 
-    <section class="seccion seccion--blanca">
-      <div class="contenedor grilla">
-        <article class="tarjeta tarjeta--borde">
-          <h3>🎯 Misión</h3>
-          <p>Acercar la tecnología a estudiantes, hogares y emprendedores con precios justos y asesoría honesta.</p>
-        </article>
-        <article class="tarjeta tarjeta--borde">
-          <h3>🔭 Visión</h3>
-          <p>Ser la tienda de reparaciones y tecnologia mas confiable del suroccidente colombiano</p>
-        </article>
-        <article class="tarjeta tarjeta--borde">
-          <h3>🤝 Valores</h3>
-          <p>Honestidad, servicio, innovación y compromiso con la región.</p>
-          <a href="contacto.html" class="btn btn--primario">Trabaja con nosotros</a>
-        </article>
-      </div>
+    <section>
+        <h2>vision</h2>
+        <p>ser un taller reconocido en popayan por la calidad de sus reparaciones y su atencion.</p>
     </section>
-
-  </main>
+    </main>
 
   <footer class="pie">
     <div class="contenedor pie__grilla">

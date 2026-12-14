@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Datos de contacto y formulario de mensajes.">
+  <title>Contacto | tecnoFix</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__barra">
+      <a href="index.html" class="logo">tecno<span>Fix</span></a>
+      
+      <input type="checkbox" id="menu" class="menu-check">
+      <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
+
+      <nav class="nav" aria-label="Menú principal">
+        <a href="index.html">inicio</a>
+        <a href="servicios.html">servicios</a>
+        <a href="productos.html">productos</a>
+        <a href="nosotros.html">nosotros</a>
+        <a href="contacto.html" aria-current="page">contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-pagina">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Contacto</p>
+        <h1>Contáctanos</h1>
+        <p>Escríbenos tus preguntas, quejas o sugerencias.</p>
+      </div>
+    </section>
+
+ <!-- datos del taller -->
+<section>
+    <h2>datos del taller</h2>
+    <address>
+        <p>tecnofix, popayan, cauca</p>
+        <p>direccion: Calle 8, Cra 18-98</p>
+        <p>whatsapp: 31268136424</p>
+        <p>correo: contacto@tecnofix.co</p>
+    </address>
+</section>
+
+     <!-- formulario de solicitud -->
+    <section>
+        <h2>solicitar una revision</h2>
+
+        <form action="mailto:contacto@tecnofix.example" method="post" enctype="text/plain">
+            <label for="nombre">nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">correo</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="celular">celular</label>
+            <input type="tel" id="celular" name="celular" required>
+
+            <label for="servicio">servicio</label>
+            <select id="servicio" name="servicio" required>
+                <option value="">elige una opcion</option>
+                <option value="diagnostico">diagnostico general</option>
+                <option value="mantenimiento">mantenimiento interno</option>
+                <option value="sistema">instalacion de sistema</option>
+                <option value="pantalla">cambio de pantalla</option>
+                <option value="bateria">cambio de bateria</option>
+                <option value="accesorio">pedido de accesorio</option>
+            </select>
+
+            <label for="descripcion">descripcion</label>
+            <textarea id="descripcion" name="descripcion" rows="4" required></textarea>
+
+            <button class="boton" type="submit">enviar</button>
+            <button class="boton" type="reset">limpiar</button>
+        </form>
+    </section>
+
+  </main>
+
+ <footer>
+        <p>&copy; tecnofix. todos los derechos reservados.</p>
+        <a href="contacto.html">contacto</a>
+    </footer>
+
+</body>
+</html>
